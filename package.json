@@ -1,0 +1,26 @@
+{
+  "name": "joplin-plugin-brewpage",
+  "version": "1.0.0",
+  "description": "Joplin plugin: publish the selected note to BrewPage as a web page and copy the link.",
+  "type": "module",
+  "license": "MIT",
+  "author": "BrewPage",
+  "homepage": "https://brewpage.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kochetkov-ma/brewpage-joplin.git"
+  },
+  "keywords": ["joplin-plugin", "joplin", "publish", "share", "markdown"],
+  "files": ["publish"],
+  "scripts": {
+    "build": "tsc && node build.mjs",
+    "test": "node --test test/*.test.ts",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "esbuild": "0.28.2",
+    "tar": "8.2.3",
+    "typescript": "7.1.2"
+  }
+}
