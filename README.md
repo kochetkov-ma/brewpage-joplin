@@ -51,6 +51,17 @@ The build writes `publish/app.brewpage.joplin.jpl` and `publish/app.brewpage.jop
 
 Questions and problems: [info@brewpage.app](mailto:info@brewpage.app)
 
+## Links
+
+- [brewpage.app](https://brewpage.app): free hosting for HTML, Markdown, files and small sites
+- [Templates](https://brewpage.app/templates): games, forms, polls and planners that save what visitors enter ([source code](https://github.com/kochetkov-ma/brewpage-templates))
+- [All integrations](https://brewpage.app/integrations): AI clients over MCP, editors, CI, command line
+- [API docs](https://kochetkov-ma.github.io/brewpage-openapi/), [help](https://brewpage.app/help)
+
 ## License
 
 [MIT](LICENSE)
+
+---
+
+Also by the author: [Yasna](https://yasna.bot) - a personal AI assistant for work and family in Telegram and MAX.
