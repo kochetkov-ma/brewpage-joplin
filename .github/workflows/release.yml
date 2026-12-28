@@ -1,0 +1,29 @@
+name: Release
+
+# npm trusted publishing: tag vX.Y.Z -> npm, no token or key.
+on:
+  push:
+    tags: ['v*.*.*']
+
+permissions:
+  contents: read
+
+jobs:
+  npm:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version-file: .nvmrc
+      - run: npm install --global npm@11.15.0 --ignore-scripts
+      - run: test "v$(jq -r .version package.json)" = "$GITHUB_REF_NAME"
+      - run: npm ci
+      - run: npm test
+      - run: npm publish --access public --provenance
