@@ -6,7 +6,7 @@ For Joplin on the desktop, version 3.7 or newer. No BrewPage account is needed.
 
 ## Install
 
-In Joplin open Settings -> Plugins, search for "BrewPage", install the plugin and restart Joplin.
+In Joplin open Tools -> Options -> Plugins (on a Mac: Joplin -> Preferences -> Plugins), search for "BrewPage", install the plugin and restart Joplin.
 
 Or take the `.jpl` file from the npm package [`joplin-plugin-brewpage`](https://www.npmjs.com/package/joplin-plugin-brewpage) (`publish` folder) and choose "Install from file" in the same settings screen.
 
